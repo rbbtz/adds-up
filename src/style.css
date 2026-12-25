@@ -1,0 +1,54 @@
+.stage { --ground: var(--pale); --wide: 104%; }
+.key { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: clamp(22px, 3vw, 44px); font-weight: 600; font-size: 16px; }
+.key span { display: flex; align-items: center; gap: 9px; }
+.wall { display: grid; grid-template-columns: 124fr 82fr 82fr 41fr; gap: 24px clamp(20px, 2.6vw, 44px); margin-top: 22px; align-items: start; }
+.wall h2 { font-size: 20px; letter-spacing: -.015em; font-weight: 680; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 0 10px; align-items: baseline; }
+.wall h2 span { font-weight: 430; font-size: 16px; }
+.dots { display: flex; flex-wrap: wrap; gap: 4px; margin-left: -4px; }
+.dots button { width: 32px; height: 38px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; border-radius: 12px; }
+.dots button:hover .d { transform: scale(1.16); }
+.dots [aria-pressed="true"] { background: var(--ink); }
+.d { position: relative; display: block; width: 22px; height: 28px; border-radius: 14px; transition: transform .4s var(--spring); }
+.zero { border: 6px solid var(--rust); }
+.fine { width: 20px; height: 20px; background: var(--green); border-radius: 50%; }
+.odd { width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--ink); background: linear-gradient(90deg, var(--ink) 50%, #fff 50%); }
+.broken::before, .broken::after { content: ""; position: absolute; left: 7px; top: -3px; width: 8px; height: 34px; border-radius: 8px; background: var(--ink); transform: rotate(38deg); }
+.broken::after { transform: rotate(-38deg); }
+.dots [aria-pressed="true"] .zero { border-color: var(--coral); }
+.dots [aria-pressed="true"] .odd { border-color: #fff; }
+.dots [aria-pressed="true"] .broken::before, .dots [aria-pressed="true"] .broken::after { background: var(--coral); }
+.detail { background: var(--ink); color: #fff; --soft: #d6dccf; display: grid; grid-template-columns: 1fr 1.1fr; gap: 24px clamp(28px, 5vw, 80px); }
+.detail h2 { font-size: clamp(30px, 3.4vw, 58px); }
+.detail p { margin-top: 12px; max-width: 50ch; }
+.faults { display: grid; gap: 12px; margin-top: 22px; }
+.faults li { background: #ffffff16; border-radius: 26px; padding: 18px 22px; }
+.faults h3 { font-size: 21px; }
+.faults p { margin-top: 6px; }
+.sheet { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-content: start; }
+.sheet div { background: #fff; color: var(--ink); border-radius: 26px; padding: 16px 20px; }
+.sheet dt { font-size: 15px; line-height: 1.25; }
+.sheet dd { font-size: clamp(22px, 2.1vw, 34px); font-weight: 680; letter-spacing: -.03em; line-height: 1.15; margin-top: 4px; overflow-wrap: anywhere; }
+.sheet .hit { background: var(--coral); }
+.own { background: var(--blue); display: grid; grid-template-columns: 1fr 1.5fr; gap: 24px clamp(28px, 5vw, 80px); }
+.own p { margin-top: 14px; max-width: 46ch; }
+.own .note { color: var(--ink); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 14px; }
+.wait { grid-column: span 2; display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
+.wait label:first-child { grid-column: 1 / -1; }
+label { display: block; font-weight: 640; font-size: 16px; margin-bottom: 5px; }
+.file { margin: 0; font-size: inherit; }
+.file:has(+ input:focus-visible) { outline: 3px solid currentColor; outline-offset: 3px; }
+#result { margin-top: 22px; }
+#result li { background: #fff; border-radius: 24px; padding: 14px 20px; margin-top: 10px; }
+#result h3 { font-size: 26px; letter-spacing: -.02em; }
+#result b { display: block; }
+.table { background: var(--mist); }
+.scroll { overflow-x: auto; margin-top: 24px; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 12px 14px; border-bottom: 2px solid #d3d8cb; font-weight: 430; }
+th:first-child { text-align: left; font-weight: 660; padding-left: 0; }
+thead th { font-weight: 640; font-size: 16px; vertical-align: bottom; line-height: 1.2; }
+.table .note { margin-top: 14px; max-width: 70ch; }
+@media (max-width: 980px) { .wall { grid-template-columns: 1fr 1fr; } .detail, .own { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .wall { grid-template-columns: minmax(0, 1fr); } .sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wait { grid-column: auto; } .dots button { width: 34px; height: 40px; } }
+.dots + h2 { margin-top: 26px; }

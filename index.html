@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adds Up</title>
+<meta name="description" content="Checks the approval and waiting numbers that health insurers must publish, and shows the ones that cannot be true.">
+<meta name="author" content="Rob Betz">
+<link rel="canonical" href="https://rbbtz.github.io/adds-up/">
+<meta property="og:type" content="website"><meta property="og:title" content="Adds Up"><meta property="og:description" content="Checks the approval and waiting numbers that health insurers must publish, and shows the ones that cannot be true."><meta property="og:url" content="https://rbbtz.github.io/adds-up/"><meta property="og:image" content="https://rbbtz.github.io/adds-up/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23f5ecc2'/%3E%3Ccircle cx='50' cy='50' r='20' fill='%23a63a22'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="src/font.woff2">
+<link rel="stylesheet" href="src/system.css">
+<link rel="stylesheet" href="src/style.css">
+<!-- The dock, search and notes shared by every project. The page works without them. -->
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } } html { view-transition-name: stage; }</style>
+<link rel="stylesheet" href="https://rbbtz.github.io/shell.css">
+<script type="module" src="https://rbbtz.github.io/shell.js"></script>
+</head>
+<body>
+<main>
+<div class="stage">
+<header class="bar"><p>Adds Up</p><a href="https://rbbtz.github.io/">Rob Betz</a></header>
+<section class="hero"><h1 id="headline">Half of these waits are zero</h1><p class="lede" id="lede"></p>
+<div class="key"><span><i class="d zero"></i>Typical wait printed as zero</span><span><i class="d broken"></i>Cannot be true</span><span><i class="d odd"></i>Odd, worth a look</span><span><i class="d fine"></i>Adds up</span></div>
+<div id="wall" class="wall"></div></section>
+</div>
+<section class="panel detail" id="detail" aria-live="polite"></section>
+<section class="panel own"><div><h2>Check yours before you post it</h2><p>The next reports are due by March 31, 2027. Type one in and see what a careful reader would catch. Nothing leaves this browser.</p><p class="row"><button class="btn" type="button" id="georgia">Load a real one</button><button class="btn" type="button" id="clear">Clear</button><label class="btn file" for="file">Open a CSV</label><input class="sr" type="file" id="file" accept=".csv,text/csv"></p><p class="note">The CSV needs the same column names as <a href="data/filings.csv">my data file</a>.</p><div id="result" role="status"></div></div>
+<form id="form" autocomplete="off"><div class="grid"><div><label for="kind">Kind of request</label><select class="field" id="kind"><option value="standard">Standard</option><option value="expedited">Urgent</option></select></div><div><label for="total">Requests</label><input class="field" id="total" inputmode="decimal" autocomplete="off"></div><div><label for="approved">Approved</label><input class="field" id="approved" inputmode="decimal" autocomplete="off"></div><div><label for="approved_pct">Approved, %</label><input class="field" id="approved_pct" inputmode="decimal" autocomplete="off"></div><div><label for="denied">Denied</label><input class="field" id="denied" inputmode="decimal" autocomplete="off"></div><div><label for="denied_pct">Denied, %</label><input class="field" id="denied_pct" inputmode="decimal" autocomplete="off"></div><div><label for="appeals">Appeals</label><input class="field" id="appeals" inputmode="decimal" autocomplete="off"></div><div><label for="overturned">Won on appeal</label><input class="field" id="overturned" inputmode="decimal" autocomplete="off"></div><div><label for="overturned_pct">Won on appeal, %</label><input class="field" id="overturned_pct" inputmode="decimal" autocomplete="off"></div><div><label for="upheld">Lost on appeal</label><input class="field" id="upheld" inputmode="decimal" autocomplete="off"></div><div class="wait"><label for="mean">Average wait</label><input class="field" id="mean" inputmode="decimal" autocomplete="off"><label class="sr" for="mean_unit">Average wait, unit</label><select class="field" id="mean_unit"><option value="days">days</option><option value="hours">hours</option><option value="">no unit</option></select></div><div class="wait"><label for="median">Middle wait</label><input class="field" id="median" inputmode="decimal" autocomplete="off"><label class="sr" for="median_unit">Middle wait, unit</label><select class="field" id="median_unit"><option value="days">days</option><option value="hours">hours</option><option value="">no unit</option></select></div></div></form></section>
+<section class="panel table"><h2 id="tablehead">Who prints zero</h2><div class="scroll" tabindex="0" role="region" aria-labelledby="tablehead"><table id="table"></table></div><p class="note" id="tablenote"></p></section>
+<section class="panel facts" aria-label="About this tool"><div><h2 class="mid">How it works</h2><ul><li>Each check is arithmetic or a line in the <a href="https://www.cms.gov/files/document/prior-authorization-metrics-reporting-overview-template.pdf">federal template</a>.</li><li>If half the waits are 2.4 days or more, the average cannot be zero.</li><li>Rounding is allowed for, so a small gap never counts as an error.</li></ul></div><div><h2 class="mid">What it cannot tell you</h2><ul><li>Whether a report is honest. Numbers can add up and still be wrong.</li><li>Who broke a rule. The template is dated July 2026, after these were posted, and using it is optional.</li><li>Which insurer is best. They cover different people and count differently.</li></ul></div><div><h2 class="mid">Where the data comes from</h2><ul><li>Reports for 2025 posted by UnitedHealthcare, Humana, Aetna, Centene, Cigna and Georgia Medicaid.</li><li>I picked these because their files could be read. They are not a sample of every insurer.</li><li>Every mark links to the file it came from.</li></ul></div></section>
+</main>
+<footer><p>By <a href="https://github.com/rbbtz">Rob Betz</a></p><p><a href="https://github.com/rbbtz/adds-up">See the code</a></p><p><a href="https://rbbtz.github.io/#all">All my projects</a></p></footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

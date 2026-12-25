@@ -1,0 +1,330 @@
+payer,plan,line,kind,total,approved,denied,approved_pct,denied_pct,appeals,overturned,upheld,overturned_pct,mean,mean_unit,median,median_unit,url
+UnitedHealthcare,H0169,Medicare Advantage,expedited,1325,969,356,73.1,26.9,,83,,55.3,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0169,Medicare Advantage,standard,40168,34736,5432,86.5,13.5,,484,,47.4,0,days,1.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0251,Medicare Advantage,expedited,2491,2225,266,89.3,10.7,,37,,27.4,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0251,Medicare Advantage,standard,32320,27341,4979,84.6,15.4,,469,,49.2,1,days,2.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0294,Medicare Advantage,expedited,5671,4835,836,85.3,14.7,,206,,57.7,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0294,Medicare Advantage,standard,90700,72715,17985,80.2,19.8,,745,,49.1,1,days,1.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0321,Medicare Advantage,expedited,3355,3016,339,89.9,10.1,,123,,58,0,days,0.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0321,Medicare Advantage,standard,38523,34598,3925,89.8,10.2,,461,,49,2,days,3.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0421,Medicare Advantage,expedited,221,164,57,74.2,25.8,,1,,6.3,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0421,Medicare Advantage,standard,3538,3030,508,85.6,14.4,,60,,60,1,days,3.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0432,Medicare Advantage,expedited,2665,2440,225,91.6,8.4,,70,,66,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0432,Medicare Advantage,standard,39696,33473,6223,84.3,15.7,,332,,58.8,1,days,2.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0543,Medicare Advantage,expedited,211339,205547,5792,97.3,2.7,,108,,46.8,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0543,Medicare Advantage,standard,1569659,1542138,27521,98.2,1.8,,385,,82.3,0,days,2.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0609,Medicare Advantage,expedited,96093,92936,3157,96.7,3.3,,874,,80.8,0,days,0.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0609,Medicare Advantage,standard,705296,653620,51676,92.7,7.3,,4355,,81.7,0,days,1.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0624,Medicare Advantage,expedited,187,153,34,81.8,18.2,,8,,100,0,days,0.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0624,Medicare Advantage,standard,10367,9261,1106,89.3,10.7,,86,,69.9,0,days,0.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0710,Medicare Advantage,expedited,111,106,5,95.5,4.5,,1,,100,0,days,0.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0710,Medicare Advantage,standard,3173,2466,707,77.7,22.3,,17,,60.7,0,days,0.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0755,Medicare Advantage,expedited,2054,1914,140,93.2,6.8,,52,,59.1,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0755,Medicare Advantage,standard,38238,30240,7998,79.1,20.9,,297,,63.5,1,days,1.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0764,Medicare Advantage,expedited,55,50,5,90.9,9.1,,1,,50,0,days,0.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H0764,Medicare Advantage,standard,499,441,58,88.4,11.6,,5,,45.5,1,days,2.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1045,Medicare Advantage,expedited,17168,14911,2257,86.9,13.1,,678,,50.6,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1045,Medicare Advantage,standard,182207,149689,32518,82.2,17.8,,2183,,47.5,1,days,2.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1278,Medicare Advantage,expedited,23935,23348,587,97.5,2.5,,179,,100.6,0,days,0.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1278,Medicare Advantage,standard,213495,203873,9622,95.5,4.5,,1132,,85.8,0,days,0.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1285,Medicare Advantage,expedited,848,731,117,86.2,13.8,,35,,50,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1285,Medicare Advantage,standard,21449,18566,2883,86.6,13.4,,307,,43.1,2,days,2.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1360,Medicare Advantage,expedited,306,293,13,95.8,4.2,,0,,0,0,days,0.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1360,Medicare Advantage,standard,1935,1794,141,92.7,7.3,,8,,57.1,1,days,2.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1537,Medicare Advantage,expedited,469,429,40,91.5,8.5,,18,,56.3,1,days,0.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1537,Medicare Advantage,standard,17926,13416,4510,74.8,25.2,,179,,61.3,1,days,1.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1659,Medicare Advantage,expedited,56,53,3,94.6,5.4,,0,,0,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1659,Medicare Advantage,standard,810,642,168,79.3,20.7,,3,,75,1,days,1.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1889,Medicare Advantage,expedited,11081,8766,2315,79.1,20.9,,665,,50.8,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H1889,Medicare Advantage,standard,178418,147885,30533,82.9,17.1,,2338,,56.8,1,days,2.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2001,Medicare Advantage,expedited,74909,66274,8635,88.5,11.5,,2534,,52.7,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2001,Medicare Advantage,standard,1854050,1419305,434745,76.6,23.4,,17236,,56.9,1,days,1.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2226,Medicare Advantage,expedited,282,254,28,90.1,9.9,,12,,70.6,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2226,Medicare Advantage,standard,13000,12447,553,95.7,4.3,,83,,24.8,2,days,3.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2247,Medicare Advantage,expedited,1268,931,337,73.4,26.6,,63,,43.2,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2247,Medicare Advantage,standard,19397,17206,2191,88.7,11.3,,213,,18.8,2,days,3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2272,Medicare Advantage,expedited,343,306,37,89.2,10.8,,7,,33.3,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2272,Medicare Advantage,standard,3200,2940,260,91.9,8.1,,33,,41.3,1,days,2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2292,Medicare Advantage,expedited,5,5,0,100,0,0,0,,,0,days,1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2292,Medicare Advantage,standard,280,248,32,88.6,11.4,,2,,66.7,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2385,Medicare Advantage,expedited,31,28,3,90.3,9.7,,0,,0,0,days,0.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2385,Medicare Advantage,standard,601,546,55,90.8,9.2,,7,,87.5,0,days,2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2406,Medicare Advantage,expedited,32936,30982,1954,94.1,5.9,,612,,58,0,days,0.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2406,Medicare Advantage,standard,416396,344462,71934,82.7,17.3,,3735,,62.1,1,days,1.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2445,Medicare Advantage,expedited,1270,928,342,73.1,26.9,,20,,14.6,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2445,Medicare Advantage,standard,18682,16209,2473,86.8,13.2,,238,,41.2,1,days,3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2509,Medicare Advantage,expedited,1829,1508,321,82.4,17.6,,54,,24.4,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2509,Medicare Advantage,standard,19482,16964,2518,87.1,12.9,,409,,43.5,1,days,2.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2531,Medicare Advantage,expedited,83,81,2,97.6,2.4,,0,,0,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2531,Medicare Advantage,standard,7282,6829,453,93.8,6.2,,99,,30,0,days,1.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2582,Medicare Advantage,expedited,1,1,0,100,0,0,0,,,0,days,0,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2582,Medicare Advantage,standard,86,79,7,91.9,8.1,,0,,0,0,days,1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2802,Medicare Advantage,expedited,6875,6022,853,87.6,12.4,,288,,63,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H2802,Medicare Advantage,standard,203602,161670,41932,79.4,20.6,,1622,,55.9,1,days,1.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3113,Medicare Advantage,expedited,2969,2555,414,86.1,13.9,,75,,36.2,0,days,0.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3113,Medicare Advantage,standard,35501,31985,3516,90.1,9.9,,557,,58.1,1,days,2.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3256,Medicare Advantage,expedited,560,437,123,78,22,,27,,71.1,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3256,Medicare Advantage,standard,18400,16090,2310,87.4,12.6,,264,,71.4,0,days,1.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3307,Medicare Advantage,expedited,19,18,1,94.7,5.3,,1,,100,0,days,0.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3307,Medicare Advantage,standard,647,507,140,78.4,21.6,,8,,57.1,1,days,1.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3379,Medicare Advantage,expedited,4168,3896,272,93.5,6.5,,96,,44.2,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3379,Medicare Advantage,standard,67401,52993,14408,78.6,21.4,,595,,54.5,1,days,1.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3387,Medicare Advantage,expedited,2379,1565,814,65.8,34.2,,176,,52.5,0,days,0.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3387,Medicare Advantage,standard,40768,36076,4692,88.5,11.5,,485,,43.9,0,days,1.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3418,Medicare Advantage,expedited,1540,1425,115,92.5,7.5,,42,,48.8,0,days,0.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3418,Medicare Advantage,standard,34822,27490,7332,78.9,21.1,,286,,56.4,1,days,1.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3794,Medicare Advantage,expedited,755,416,339,55.1,44.9,,52,,55.9,0,days,0.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3794,Medicare Advantage,standard,15127,13328,1799,88.1,11.9,,127,,50.6,0,days,1.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3805,Medicare Advantage,expedited,7481,7033,448,94,6,,156,,73.2,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H3805,Medicare Advantage,standard,106551,91067,15484,85.5,14.5,,884,,62.1,1,days,2.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H4032,Medicare Advantage,standard,8,8,0,100,0,0,0,,,0,days,0,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H4514,Medicare Advantage,expedited,27662,26724,938,96.6,3.4,,305,,108.9,0,days,0.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H4514,Medicare Advantage,standard,226988,216138,10850,95.2,4.8,,1289,,90,0,days,1.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H4527,Medicare Advantage,expedited,34494,33622,872,97.5,2.5,,267,,97.4,0,days,0.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H4527,Medicare Advantage,standard,257844,249139,8705,96.6,3.4,,1077,,93.7,0,days,0.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H4604,Medicare Advantage,expedited,8357,7971,386,95.4,4.6,,119,,70,0,days,0.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H4604,Medicare Advantage,standard,88018,75213,12805,85.5,14.5,,887,,71,1,days,1.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5008,Medicare Advantage,expedited,1711,1371,340,80.1,19.9,,68,,50.4,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5008,Medicare Advantage,standard,28492,24152,4340,84.8,15.2,,375,,50.3,1,days,2.2,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5253,Medicare Advantage,expedited,22290,19836,2454,89,11,,505,,53.7,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5253,Medicare Advantage,standard,643001,521259,121742,81.1,18.9,,4686,,55.9,1,days,1.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5322,Medicare Advantage,expedited,8923,8262,661,92.6,7.4,,189,,76.5,0,days,0.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5322,Medicare Advantage,standard,135667,123422,12245,91,9,,1039,,61.6,0,days,1.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5420,Medicare Advantage,expedited,2644,2348,296,88.8,11.2,,54,,36.2,1,days,0.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5420,Medicare Advantage,standard,13287,11850,1437,89.2,10.8,,178,,21.1,1,days,2.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5435,Medicare Advantage,expedited,7,7,0,100,0,,0,,0,2,days,1.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5435,Medicare Advantage,standard,82,64,18,78,22,,1,,33.3,5,days,5.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5652,Medicare Advantage,expedited,24,21,3,87.5,12.5,,0,,0,1,days,0.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H5652,Medicare Advantage,standard,3326,3285,41,98.8,1.2,,2,,15.4,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H6595,Medicare Advantage,expedited,740,638,102,86.2,13.8,,14,,38.9,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H6595,Medicare Advantage,standard,11208,9415,1793,84,16,,202,,46.8,1,days,2.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H6706,Medicare Advantage,expedited,4,4,0,100,0,0,0,,,1,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H6706,Medicare Advantage,standard,133,119,14,89.5,10.5,,4,,100,1,days,2.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H6824,Medicare Advantage,expedited,18,18,0,100,0,0,0,,,1,days,0.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H6824,Medicare Advantage,standard,153,151,2,98.7,1.3,,0,,0,2,days,3.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H7464,Medicare Advantage,expedited,873,540,333,61.9,38.1,,71,,44.4,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H7464,Medicare Advantage,standard,12419,10943,1476,88.1,11.9,,130,,32.3,1,days,2.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H7833,Medicare Advantage,expedited,149,147,2,98.7,1.3,,1,,5.9,1,days,0.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H7833,Medicare Advantage,standard,2271,2255,16,99.3,0.7,,4,,7.8,0,days,0.6,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H8211,Medicare Advantage,expedited,243,215,28,88.5,11.5,,4,,28.6,0,days,0.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H8211,Medicare Advantage,standard,12822,10145,2677,79.1,20.9,,118,,50.2,1,days,1.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H8768,Medicare Advantage,expedited,13391,12306,1085,91.9,8.1,,290,,49.7,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H8768,Medicare Advantage,standard,310977,247019,63958,79.4,20.6,,2438,,55.8,1,days,1.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H9239,Medicare Advantage,expedited,115,112,3,97.4,2.6,,0,,0,1,days,0.9,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,H9239,Medicare Advantage,standard,6262,6108,154,97.5,2.5,,27,,19.1,1,days,2.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R0759,Medicare Advantage,expedited,1048,950,98,90.6,9.4,,31,,51.7,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R0759,Medicare Advantage,standard,13563,10691,2872,78.8,21.2,,158,,62,1,days,1.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R2604,Medicare Advantage,expedited,465,389,76,83.7,16.3,,8,,29.6,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R2604,Medicare Advantage,standard,11155,8854,2301,79.4,20.6,,113,,54.9,1,days,1.8,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R3444,Medicare Advantage,expedited,114,106,8,93,7,,1,,100,0,days,0.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R3444,Medicare Advantage,standard,3155,2567,588,81.4,18.6,,14,,63.6,0,days,1.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R5342,Medicare Advantage,expedited,335,279,56,83.3,16.7,,29,,65.9,0,days,0.5,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R5342,Medicare Advantage,standard,8366,6519,1847,77.9,22.1,,80,,48.8,1,days,1.7,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R6801,Medicare Advantage,expedited,8492,8242,250,97.1,2.9,,70,,90.9,0,days,0.3,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R6801,Medicare Advantage,standard,89493,85895,3598,96,4,,383,,97,0,days,1.1,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+UnitedHealthcare,R7444,Medicare Advantage,standard,18,13,5,72.2,27.8,0,0,,,2,days,2.4,days,https://www.uhc.com/content/dam/uhcdotcom/en/Legal/PDF/CMS-Interoperability-Medicare-Advantage-2025.pdf
+Aetna,H0523,Medicare Advantage,standard,,,,97.61,2.39,,,,53.33,3.06,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H0523,Medicare Advantage,expedited,,,,97.06,2.94,,,,,0.54,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H0562,Medicare Advantage,standard,,,,100,0,0,,,,2,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H0628,Medicare Advantage,standard,,,,92.32,7.68,,,,89.47,1.28,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H0628,Medicare Advantage,expedited,,,,86.34,13.66,,,,,0.32,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1109,Medicare Advantage,standard,,,,92.32,7.68,,,,82.61,1.39,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1109,Medicare Advantage,expedited,,,,93.06,6.94,,,,,0.14,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1206,Medicare Advantage,standard,,,,94.04,5.96,,,,87.18,1.17,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1206,Medicare Advantage,expedited,,,,94.05,5.95,,,,,0.2,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1608,Medicare Advantage,standard,,,,91.83,8.17,,,,92.4,1.45,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1608,Medicare Advantage,expedited,,,,87.46,12.54,,,,,0.33,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1609,Medicare Advantage,standard,,,,89.64,10.36,,,,83.79,1.5,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1609,Medicare Advantage,expedited,,,,88.22,11.78,,,,,0.25,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1692,Medicare Advantage,standard,,,,90.41,9.59,,,,90.69,1.47,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H1692,Medicare Advantage,expedited,,,,83.53,16.47,,,,,0.37,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H2056,Medicare Advantage,standard,,,,92.78,7.22,,,,88.46,1.5,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H2056,Medicare Advantage,expedited,,,,90.35,9.65,,,,,0.38,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H2293,Medicare Advantage,standard,,,,91.71,8.29,,,,88.86,1.53,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H2293,Medicare Advantage,expedited,,,,85.4,14.6,,,,,0.32,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H2663,Medicare Advantage,standard,,,,93.23,6.77,,,,90.12,1.24,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H2663,Medicare Advantage,expedited,,,,89.01,10.99,,,,,0.29,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3146,Medicare Advantage,standard,,,,92.91,7.09,,,,86.28,1.33,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3146,Medicare Advantage,expedited,,,,90.36,9.64,,,,,0.32,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3152,Medicare Advantage,standard,,,,94.5,5.5,,,,81.2,1.06,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3152,Medicare Advantage,expedited,,,,91.75,8.25,,,,,0.24,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3192,Medicare Advantage,standard,,,,90.63,9.37,,,,85.3,1.6,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3192,Medicare Advantage,expedited,,,,86.61,13.39,,,,,0.34,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3219,Medicare Advantage,standard,,,,88.53,11.47,,,,80.43,2.28,days,1,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3219,Medicare Advantage,expedited,,,,86.86,13.14,,,,,0.65,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3239,Medicare Advantage,standard,,,,89.59,10.41,,,,84.71,1.69,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3239,Medicare Advantage,expedited,,,,85.32,14.68,,,,,0.38,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3288,Medicare Advantage,standard,,,,89.06,10.94,,,,90.48,1.66,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3288,Medicare Advantage,expedited,,,,85.47,14.53,,,,,0.41,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3312,Medicare Advantage,standard,,,,92.69,7.31,,,,82.33,1.3,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3312,Medicare Advantage,expedited,,,,85.4,14.6,,,,,0.45,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3597,Medicare Advantage,standard,,,,94.54,5.46,,,,91.25,1.15,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3597,Medicare Advantage,expedited,,,,92.23,7.77,,,,,0.23,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3748,Medicare Advantage,standard,,,,92.72,7.28,,,,90.62,1.47,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3748,Medicare Advantage,expedited,,,,92,8,,,,,0.18,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3928,Medicare Advantage,standard,,,,89.58,10.42,,,,87.1,1.54,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3928,Medicare Advantage,expedited,,,,81.43,18.57,,,,,0.43,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3931,Medicare Advantage,standard,,,,90.5,9.5,,,,87.93,1.68,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3931,Medicare Advantage,expedited,,,,85.03,14.97,,,,,0.41,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3959,Medicare Advantage,standard,,,,93.95,6.05,,,,87.59,1.11,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H3959,Medicare Advantage,expedited,,,,90.55,9.45,,,,,0.27,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4523,Medicare Advantage,standard,,,,87.27,12.73,,,,88.96,1.8,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4523,Medicare Advantage,expedited,,,,83.56,16.44,,,,,0.33,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4711,Medicare Advantage,standard,,,,88.7,11.3,,,,86.71,1.93,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4711,Medicare Advantage,expedited,,,,85.21,14.79,,,,,0.38,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4835,Medicare Advantage,standard,,,,89.31,10.69,,,,88.46,1.81,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4835,Medicare Advantage,expedited,,,,80.74,19.26,,,,,0.47,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4982,Medicare Advantage,standard,,,,97.96,2.04,,,,56.58,2.3,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H4982,Medicare Advantage,expedited,,,,97.21,2.79,,,,,0.37,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5302,Medicare Advantage,standard,,,,92.56,7.44,,,,85.65,1.29,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5302,Medicare Advantage,expedited,,,,86.65,13.35,,,,,0.3,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5309,Medicare Advantage,standard,,,,83.66,16.34,,,,95.37,2.71,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5309,Medicare Advantage,expedited,,,,75.27,24.73,,,,,0.33,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5325,Medicare Advantage,standard,,,,91.32,8.68,,,,83.73,1.47,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5325,Medicare Advantage,expedited,,,,86.82,13.18,,,,,0.33,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5337,Medicare Advantage,standard,,,,93.41,6.59,0,,,,0.86,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5521,Medicare Advantage,standard,,,,92.14,7.86,,,,89.7,1.44,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5521,Medicare Advantage,expedited,,,,89.13,10.87,,,,,0.32,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5522,Medicare Advantage,standard,,,,93.03,6.97,,,,90.32,1.28,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5522,Medicare Advantage,expedited,,,,89.05,10.95,,,,,0.29,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5593,Medicare Advantage,standard,,,,93,7,,,,85.71,1.36,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5593,Medicare Advantage,expedited,,,,83.96,16.04,,,,,0.66,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5793,Medicare Advantage,standard,,,,94.22,5.78,,,,86.22,1.13,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H5793,Medicare Advantage,expedited,,,,87.12,12.88,,,,,0.38,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H7149,Medicare Advantage,standard,,,,92.24,7.76,,,,88.55,1.53,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H7149,Medicare Advantage,expedited,,,,86.91,13.09,,,,,0.38,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H7301,Medicare Advantage,standard,,,,93.98,6.02,,,,89.77,1.21,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H7301,Medicare Advantage,expedited,,,,88.49,11.51,,,,,0.28,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H8332,Medicare Advantage,standard,,,,86.82,13.18,,,,72.22,1.46,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H8332,Medicare Advantage,expedited,,,,84.31,15.69,,,,,0.43,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H8597,Medicare Advantage,standard,,,,87.35,12.65,,,,86.35,1.79,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H8597,Medicare Advantage,expedited,,,,83.74,16.26,,,,,0.38,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H8649,Medicare Advantage,standard,,,,89.83,10.17,,,,90.34,1.93,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H8649,Medicare Advantage,expedited,,,,85.47,14.53,,,,,0.46,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H9431,Medicare Advantage,standard,,,,80.14,19.86,,,,93.75,2.67,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,H9431,Medicare Advantage,expedited,,,,85.71,14.29,,,,,0.14,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,R6694,Medicare Advantage,standard,,,,94.54,5.46,,,,94.74,0.96,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Aetna,R6694,Medicare Advantage,expedited,,,,93.48,6.52,,,,,0.22,days,0,days,https://www.aetna.com/content/dam/aetna/pdfs/wwwaetnamedicarecomSSL/individual/website/2025_PA_Metric_Report.pdf
+Humana,FL,Medicaid,standard,746974,727877,19097,97.44,2.56,2499,190,2309,7.6,1,days,1,days,https://assets.humana.com/is/content/humana/Humana_FL_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,FL,Medicaid,expedited,9365,5538,3827,59.14,40.86,,,,,13,hours,3,hours,https://assets.humana.com/is/content/humana/Humana_FL_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0028,Medicare Advantage,standard,609174,557972,51202,91.59,8.41,1341,917,424,68.38,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H0028_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0028,Medicare Advantage,expedited,34175,31960,2215,93.52,6.48,,,,,7,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H0028_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0292,Medicare Advantage,standard,16471,15562,909,94.48,5.52,40,25,15,62.5,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H0292_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0292,Medicare Advantage,expedited,262,243,19,92.75,7.25,,,,,6,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H0292_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0473,Medicare Advantage,standard,27374,24783,2591,90.53,9.47,68,41,27,60.29,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H0473_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0473,Medicare Advantage,expedited,988,913,75,92.41,7.59,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H0473_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0783,Medicare Advantage,standard,1766,1543,223,87.37,12.63,6,5,1,83.33,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H0783_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H0783,Medicare Advantage,expedited,50,44,6,88,12,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H0783_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H1036,Medicare Advantage,standard,1303837,1212346,91491,92.98,7.02,1561,870,691,55.73,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H1036_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H1036,Medicare Advantage,expedited,10354,8557,1797,82.64,17.36,,,,,9,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H1036_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H1468,Medicare Advantage,standard,209665,193256,16409,92.17,7.83,291,196,95,67.35,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H1468_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H1468,Medicare Advantage,expedited,3861,3372,489,87.33,12.67,,,,,9,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H1468_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H1951,Medicare Advantage,standard,313462,294474,18988,93.94,6.06,544,343,201,63.05,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H1951_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H1951,Medicare Advantage,expedited,4505,4073,432,90.41,9.59,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H1951_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2029,Medicare Advantage,standard,654,632,22,96.64,3.36,2,2,0,100,1,days,1,days,https://assets.humana.com/is/content/humana/Humana_H2029_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2029,Medicare Advantage,expedited,188,187,1,99.47,0.53,,,,,5,hours,2,hours,https://assets.humana.com/is/content/humana/Humana_H2029_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2463,Medicare Advantage,standard,2345,2069,276,88.23,11.77,7,5,2,71.43,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H2463_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2463,Medicare Advantage,expedited,82,78,4,95.12,4.88,,,,,6,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H2463_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2486,Medicare Advantage,standard,9305,8641,664,92.86,7.14,22,10,12,45.45,2,days,0,days,https://assets.humana.com/is/content/humana/Humana_H2486_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2486,Medicare Advantage,expedited,593,567,26,95.62,4.38,,,,,9,hours,1,hours,https://assets.humana.com/is/content/humana/Humana_H2486_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2875,Medicare Advantage,standard,644,605,39,93.94,6.06,1,1,0,100,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H2875_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H2875,Medicare Advantage,expedited,15,13,2,86.67,13.33,,,,,10,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H2875_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H3533,Medicare Advantage,standard,45243,41227,4016,91.12,8.88,102,68,34,66.67,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H3533_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H3533,Medicare Advantage,expedited,1494,1310,184,87.68,12.32,,,,,6,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H3533_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H4141,Medicare Advantage,standard,115790,106977,8813,92.39,7.61,208,123,85,59.13,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H4141_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H4141,Medicare Advantage,expedited,2323,1963,360,84.5,15.5,,,,,7,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H4141_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H4461,Medicare Advantage,standard,280178,262891,17287,93.83,6.17,467,313,154,67.02,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H4461_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H4461,Medicare Advantage,expedited,4881,4424,457,90.64,9.36,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H4461_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H4623,Medicare Advantage,standard,19870,18657,1213,93.9,6.1,40,20,20,50,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H4623_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H4623,Medicare Advantage,expedited,313,285,28,91.05,8.95,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H4623_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5178,Medicare Advantage,standard,567,520,47,91.71,8.29,0,0,0,0,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H5178_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5178,Medicare Advantage,expedited,5,4,1,80,20,,,,,11,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H5178_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5216,Medicare Advantage,standard,4238164,3947075,291089,93.13,6.87,9075,5982,3093,65.92,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H5216_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5216,Medicare Advantage,expedited,107448,96491,10957,89.8,10.2,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H5216_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5377,Medicare Advantage,standard,1197,1111,86,92.82,7.18,2,1,1,50,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H5377_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5377,Medicare Advantage,expedited,23,20,3,86.96,13.04,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H5377_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5525,Medicare Advantage,standard,281985,260547,21438,92.4,7.6,565,379,186,67.08,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H5525_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5525,Medicare Advantage,expedited,6596,5814,782,88.14,11.86,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H5525_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5619,Medicare Advantage,standard,1239541,1176426,63115,94.91,5.09,1587,1048,539,66.04,2,days,0,days,https://assets.humana.com/is/content/humana/Humana_H5619_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5619,Medicare Advantage,expedited,102598,98782,3816,96.28,3.72,,,,,10,hours,1,hours,https://assets.humana.com/is/content/humana/Humana_H5619_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5970,Medicare Advantage,standard,87764,81430,6334,92.78,7.22,211,133,78,63.03,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H5970_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H5970,Medicare Advantage,expedited,2566,2265,301,88.27,11.73,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H5970_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H6622,Medicare Advantage,standard,473169,434660,38509,91.86,8.14,1026,616,410,60.04,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H6622_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H6622,Medicare Advantage,expedited,11862,10824,1038,91.25,8.75,,,,,7,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H6622_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H7284,Medicare Advantage,standard,35805,33174,2631,92.65,7.35,89,63,26,70.79,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H7284_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H7284,Medicare Advantage,expedited,1182,1036,146,87.65,12.35,,,,,6,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H7284_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H7617,Medicare Advantage,standard,22733,21750,983,95.68,4.32,44,28,16,63.64,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H7617_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H7617,Medicare Advantage,expedited,494,464,30,93.93,6.07,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H7617_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H8145,Medicare Advantage,standard,29338,27073,2265,92.28,7.72,61,35,26,57.38,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H8145_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H8145,Medicare Advantage,expedited,922,829,93,89.91,10.09,,,,,4,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H8145_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H8908,Medicare Advantage,standard,61080,55422,5658,90.74,9.26,139,90,49,64.75,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_H8908_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,H8908,Medicare Advantage,expedited,1231,1111,120,90.25,9.75,,,,,6,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_H8908_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,IL,Medicaid,standard,15116,14552,564,96.27,3.73,6,4,2,66.67,0,days,0,days,https://assets.humana.com/is/content/humana/Humana_IL_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,IL,Medicaid,expedited,243,232,11,95.47,4.53,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_IL_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,IN,Medicaid,standard,26092,22791,3301,87.35,12.65,991,52,939,5.25,4,days,1,days,https://assets.humana.com/is/content/humana/Humana_IN_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,IN,Medicaid,expedited,1722,1323,399,76.83,23.17,,,,,47,hours,11,hours,https://assets.humana.com/is/content/humana/Humana_IN_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,KY,Medicaid,standard,185535,161811,23724,87.21,12.79,799,233,566,29.16,1,days,1,days,https://assets.humana.com/is/content/humana/Humana_KY_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,KY,Medicaid,expedited,29501,28872,629,97.87,2.13,,,,,16,hours,7,hours,https://assets.humana.com/is/content/humana/Humana_KY_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,LA,Medicaid,standard,36389,34621,1768,95.14,4.86,55,17,38,30.91,2,days,1,days,https://assets.humana.com/is/content/humana/Humana_LA_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,LA,Medicaid,expedited,797,554,243,69.51,30.49,,,,,7,hours,3,hours,https://assets.humana.com/is/content/humana/Humana_LA_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,OH,Medicaid,standard,61339,52099,9240,84.94,15.06,541,93,448,17.19,1,days,1,days,https://assets.humana.com/is/content/humana/Humana_OH_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,OH,Medicaid,expedited,3296,2692,604,81.67,18.33,,,,,9,hours,2,hours,https://assets.humana.com/is/content/humana/Humana_OH_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,OK,Medicaid,standard,86086,78740,7346,91.47,8.53,88,24,64,27.27,1,days,1,days,https://assets.humana.com/is/content/humana/Humana_OK_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,OK,Medicaid,expedited,3725,1663,2062,44.64,55.36,,,,,7,hours,4,hours,https://assets.humana.com/is/content/humana/Humana_OK_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R0110,Medicare Advantage,standard,64860,60560,4300,93.37,6.63,103,78,25,75.73,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_R0110_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R0110,Medicare Advantage,expedited,1123,1024,99,91.18,8.82,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_R0110_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R1532,Medicare Advantage,standard,4811,4444,367,92.37,7.63,13,9,4,69.23,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_R1532_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R1532,Medicare Advantage,expedited,82,77,5,93.9,6.1,,,,,6,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_R1532_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R4182,Medicare Advantage,standard,18808,17072,1736,90.77,9.23,46,31,15,67.39,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_R4182_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R4182,Medicare Advantage,expedited,739,676,63,91.47,8.53,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_R4182_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R5361,Medicare Advantage,standard,5148,4813,335,93.49,6.51,9,6,3,66.67,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_R5361_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R5361,Medicare Advantage,expedited,81,76,5,93.83,6.17,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_R5361_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R5826,Medicare Advantage,standard,7308,6906,402,94.5,5.5,18,9,9,50,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_R5826_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R5826,Medicare Advantage,expedited,297,270,27,90.91,9.09,,,,,6,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_R5826_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R7220,Medicare Advantage,standard,1971,1816,155,92.14,7.86,2,2,0,100,1,days,0,days,https://assets.humana.com/is/content/humana/Humana_R7220_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,R7220,Medicare Advantage,expedited,75,70,5,93.33,6.67,,,,,5,hours,0,hours,https://assets.humana.com/is/content/humana/Humana_R7220_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,SC,Medicaid,standard,14667,13074,1593,89.14,10.86,48,21,27,43.75,3,days,2,days,https://assets.humana.com/is/content/humana/Humana_SC_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,SC,Medicaid,expedited,3799,1541,2258,40.56,59.44,,,,,10,hours,8,hours,https://assets.humana.com/is/content/humana/Humana_SC_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,VA,Medicaid,standard,32969,29118,3851,88.32,11.68,39,7,,17.95,3.1,days,1,days,https://assets.humana.com/is/content/humana/Humana_VA_Prior_Auth_Metrics_PlanYear2025pdf
+Humana,VA,Medicaid,expedited,2275,1462,813,64.26,35.74,,,,,20.4,hours,4.1,hours,https://assets.humana.com/is/content/humana/Humana_VA_Prior_Auth_Metrics_PlanYear2025pdf
+Centene,91450,Marketplace,standard,54027,39983,14044,74.01,25.99,378,141,,37.3,4,days,1,days,https://www.ambetterhealth.com/content/dam/centene/ambetteraz/pdfs/AZ_MKT_AZCompleteHealth_91450_MetricsSummary_R.pdf
+Centene,91450,Marketplace,expedited,3730,2834,896,75.98,24.02,59,22,,37.29,2,days,1,days,https://www.ambetterhealth.com/content/dam/centene/ambetteraz/pdfs/AZ_MKT_AZCompleteHealth_91450_MetricsSummary_R.pdf
+Centene,49004,Marketplace,standard,419452,331373,88079,79,21,3670,2137,,58.23,4,days,0,days,https://www.ambetterhealth.com/content/dam/centene/Sunshine/Ambetter/PDFs/FL_MKT_AH_49004_MetricsSummary_R.pdf
+Centene,49004,Marketplace,expedited,30415,24217,6198,79.62,20.38,3899,2491,,63.89,1,days,1,days,https://www.ambetterhealth.com/content/dam/centene/Sunshine/Ambetter/PDFs/FL_MKT_AH_49004_MetricsSummary_R.pdf
+Centene,86382,Marketplace,standard,6402,5232,1170,81.72,18.28,53,34,,64.15,4,days,0,days,https://www.ambetterhealth.com/content/dam/centene/Sunshine/Ambetter/PDFs/FL_MKT_AH_86382_MetricsSummary_R.pdf
+Centene,86382,Marketplace,expedited,559,442,117,79.07,20.93,78,53,,67.95,1,days,1,days,https://www.ambetterhealth.com/content/dam/centene/Sunshine/Ambetter/PDFs/FL_MKT_AH_86382_MetricsSummary_R.pdf
+Centene,35065,Marketplace,standard,56928,42933,13995,75.42,24.58,1884,684,,36.31,2,days,1,days,https://www.ambetterhealth.com/content/dam/centene/mhsindiana/Ambetter/PDFs/IN_MKT_AH_35065_MetricsSummary_R.pdf
+Centene,35065,Marketplace,expedited,2976,2224,752,74.73,25.27,148,86,,58.11,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/mhsindiana/Ambetter/PDFs/IN_MKT_AH_35065_MetricsSummary_R.pdf
+Centene,34368,Marketplace,standard,64114,47752,16362,74.48,25.52,1702,891,,52.35,5,days,2,days,https://www.ambetterhealth.com/content/dam/centene/sunflower/ambetter/pdfs/KS_MKT_ABSunflowerHealth_34368_MetricsSummary_R.pdf
+Centene,34368,Marketplace,expedited,1628,1344,284,82.56,17.44,111,79,,71.17,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/sunflower/ambetter/pdfs/KS_MKT_ABSunflowerHealth_34368_MetricsSummary_R.pdf
+Centene,90787,Marketplace,standard,22862,17318,5544,75.75,24.25,523,160,,30.59,3,days,2,days,https://www.ambetterhealth.com/content/dam/centene/louisiana-health-connect/ambetter/pdf/LA_MKT_ABLAHealthcareConnect_90787_MetricsSummary_R.pdf
+Centene,90787,Marketplace,expedited,1230,919,311,74.72,25.28,33,17,,51.52,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/louisiana-health-connect/ambetter/pdf/LA_MKT_ABLAHealthcareConnect_90787_MetricsSummary_R.pdf
+Centene,99723,Marketplace,standard,89747,69279,20468,77.19,22.81,2503,1441,,57.57,2,days,0,days,https://www.ambetterhealth.com/content/dam/centene/home-state-health/ambetter/pdfs/MO_MKT_ABHomeStateHealth_99723_MetricsSummary_R-1.pdf
+Centene,99723,Marketplace,expedited,2491,1923,568,77.2,22.8,69,40,,57.97,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/home-state-health/ambetter/pdfs/MO_MKT_ABHomeStateHealth_99723_MetricsSummary_R-1.pdf
+Centene,90714,Marketplace,standard,91950,72160,19790,78.48,21.52,1120,379,,33.84,2,days,1,days,https://www.ambetterhealth.com/content/dam/centene/Magnolia/Ambetter/PDFs/MS_MKT_ABMagnoliaHealth_90714_MetricsSummary_R.pdf
+Centene,90714,Marketplace,expedited,3356,2695,661,80.3,19.7,140,128,,91.43,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/Magnolia/Ambetter/PDFs/MS_MKT_ABMagnoliaHealth_90714_MetricsSummary_R.pdf
+Centene,77264,Marketplace,standard,50371,39953,10418,79.32,20.68,1679,870,,51.82,2,days,1,days,https://www.ambetterhealth.com/content/dam/centene/ambetternc/pdfs/NC_MKT_ABNoCarolina_77264_MetricsSummary_R.pdf
+Centene,77264,Marketplace,expedited,1602,1215,387,75.84,24.16,102,62,,60.78,1,days,1,days,https://www.ambetterhealth.com/content/dam/centene/ambetternc/pdfs/NC_MKT_ABNoCarolina_77264_MetricsSummary_R.pdf
+Centene,41047,Marketplace,standard,52991,37954,15037,71.62,28.38,441,251,,56.92,4,days,2,days,https://www.ambetterhealth.com/content/dam/centene/Buckeye/Ambetter/PDFs/OH_MKT_ABBuckeyeHealthPlan_41047_MetricsSummary_R.pdf
+Centene,41047,Marketplace,expedited,3499,2657,842,75.94,24.06,61,30,,49.18,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/Buckeye/Ambetter/PDFs/OH_MKT_ABBuckeyeHealthPlan_41047_MetricsSummary_R.pdf
+Centene,79222,Marketplace,standard,99318,78008,21310,78.54,21.46,1646,935,,56.8,4,days,1,days,https://www.ambetterhealth.com/content/dam/centene/absolute-total-care/ambetter/pdfs/SC_MKT_ABAbsoluteTotalCare_79222_MetricsSummary_R.pdf
+Centene,79222,Marketplace,expedited,4020,2938,1082,73.08,26.92,254,169,,66.54,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/absolute-total-care/ambetter/pdfs/SC_MKT_ABAbsoluteTotalCare_79222_MetricsSummary_R.pdf
+Centene,70111,Marketplace,standard,104566,80766,23800,77.24,22.76,3238,2218,,68.5,2,days,1,days,https://www.ambetterhealth.com/content/dam/centene/ambettertn/pdfs/TN_MKT_ABofTN_70111_MetricsSummary_R.pdf
+Centene,70111,Marketplace,expedited,2475,2063,412,83.35,16.65,148,93,,62.84,1,days,0,days,https://www.ambetterhealth.com/content/dam/centene/ambettertn/pdfs/TN_MKT_ABofTN_70111_MetricsSummary_R.pdf
+Centene,29418,Marketplace,standard,218062,146238,71824,67.06,32.94,3439,2129,,61.91,2,days,1,days,https://www.ambetterhealth.com/content/dam/centene/Superior/Ambetter/PDFs/TX_MKT_ABSuperiorHealthPlan_29418_MetricsSummary_R.pdf
+Centene,29418,Marketplace,expedited,6747,5145,1602,76.26,23.74,378,263,,69.58,3,days,1,days,https://www.ambetterhealth.com/content/dam/centene/Superior/Ambetter/PDFs/TX_MKT_ABSuperiorHealthPlan_29418_MetricsSummary_R.pdf
+Centene,87226,Marketplace,standard,89666,60540,29126,67.52,32.48,1297,779,,60.06,2,days,1,days,https://www.ambetterhealth.com/content/dam/centene/Superior/Ambetter/PDFs/TX_MKT_ABSuperiorHealthPlan_87226_MetricsSummary_R.pdf
+Centene,87226,Marketplace,expedited,4992,3453,1539,69.17,30.83,144,92,,63.89,3,days,1,days,https://www.ambetterhealth.com/content/dam/centene/Superior/Ambetter/PDFs/TX_MKT_ABSuperiorHealthPlan_87226_MetricsSummary_R.pdf
+Centene,CA-CalViva,Medicaid,standard,310319,290654,19665,93.66,6.34,493,238,,48.28,3,days,0,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/hn-calviva-provider-26-400-prior-auth-metrics.pdf
+Centene,CA-CalViva,Medicaid,expedited,42465,40299,2166,94.9,5.1,76,36,,47.37,1,days,0,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/hn-calviva-provider-26-400-prior-auth-metrics.pdf
+Centene,CA-Imperial,Medicaid,standard,57406,53059,4347,92.43,7.57,77,37,,48.05,3,days,1,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/hn-chpiv-provider-26-402-prior-auth-metrics.pdf
+Centene,CA-Imperial,Medicaid,expedited,13973,13529,444,96.82,3.18,16,6,,37.5,1,days,1,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/hn-chpiv-provider-26-402-prior-auth-metrics.pdf
+Centene,CA-SHP,Medicaid,standard,3096168,3020354,75814,97.55,2.45,1017,404,,39.72,2,days,0,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/hn-provider-26-404-prior-auth-metrics.pdf
+Centene,CA-SHP,Medicaid,expedited,394719,377670,17049,95.68,4.32,191,72,,37.7,1,days,0,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/hn-provider-26-404-prior-auth-metrics.pdf
+Centene,H0562,Medicare Advantage,standard,184541,180957,3584,98.06,1.94,92,71,,77.17,3,days,1,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/wcbhn-provider-26-395-prior-auth-metrics-h0562.pdf
+Centene,H0562,Medicare Advantage,expedited,24953,24237,716,97.13,2.87,23,22,,95.65,1,days,1,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/wcbhn-provider-26-395-prior-auth-metrics-h0562.pdf
+Centene,H3561,Medicare Advantage,standard,290257,284520,5737,98.02,1.98,120,93,,77.5,3,days,1,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/wcbhn-provider-26-396-prior-auth-metrics-h3561.pdf
+Centene,H3561,Medicare Advantage,expedited,40022,38810,1212,96.97,3.03,32,26,,81.25,0,days,1,days,https://www.healthnet.com/content/dam/centene/healthnet/pdfs/provider/ca/provider-library/wcbhn-provider-26-396-prior-auth-metrics-h3561.pdf
+Cigna,Marketplace,Marketplace,standard,,,,73,27,,,,16,3.95,days,0,,https://www.cigna.com/static/www-cigna-com/docs/cms-annual-prior-authorization-statistics-2025.pdf
+Cigna,Marketplace,Marketplace,expedited,,,,78,22,,,,,1.53,days,0,,https://www.cigna.com/static/www-cigna-com/docs/cms-annual-prior-authorization-statistics-2025.pdf
+Georgia Medicaid,State program,Medicaid,standard,719590,702508,16276,97.626,2.261,598537,4430,3693,0.74,3.09,days,3.5,days,https://dch.georgia.gov/document/document/georgia-medicaid-prior-authorization-metrics-cy2025/download

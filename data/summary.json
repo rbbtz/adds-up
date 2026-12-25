@@ -1,0 +1,56 @@
+[
+ {
+  "payer": "UnitedHealthcare",
+  "plans": 63,
+  "sections": 124,
+  "zero_median": 2,
+  "zero_share": 2.0,
+  "zero_average": 74,
+  "plain_average_denied": 13.3
+ },
+ {
+  "payer": "Humana",
+  "plans": 41,
+  "sections": 82,
+  "zero_median": 62,
+  "zero_share": 76.0,
+  "zero_average": 1,
+  "plain_average_denied": 7.8
+ },
+ {
+  "payer": "Aetna",
+  "plans": 42,
+  "sections": 82,
+  "zero_median": 81,
+  "zero_share": 99.0,
+  "zero_average": 0,
+  "plain_average_denied": 8.4
+ },
+ {
+  "payer": "Centene",
+  "plans": 19,
+  "sections": 38,
+  "zero_median": 15,
+  "zero_share": 39.0,
+  "zero_average": 1,
+  "plain_average_denied": 19.1
+ },
+ {
+  "payer": "Cigna",
+  "plans": 1,
+  "sections": 2,
+  "zero_median": 2,
+  "zero_share": 100.0,
+  "zero_average": 0,
+  "plain_average_denied": 27.0
+ },
+ {
+  "payer": "Georgia Medicaid",
+  "plans": 1,
+  "sections": 1,
+  "zero_median": 0,
+  "zero_share": 0.0,
+  "zero_average": 0,
+  "plain_average_denied": 2.3
+ }
+]
